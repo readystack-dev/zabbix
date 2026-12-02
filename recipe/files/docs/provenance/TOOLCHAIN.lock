@@ -79,20 +79,35 @@
       "min_version": "1.20.1-6ubuntu2.12",
       "package": "libkrb5support0",
       "reason": "USN-9202-1: libkrb5support0 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+    },
+    {
+      "min_version": "74.2-1ubuntu3.2",
+      "package": "libicu74",
+      "reason": "UBUNTU-CVE-2025-5222: libicu74 74.2-1ubuntu3.1 -> 74.2-1ubuntu3.2"
+    },
+    {
+      "min_version": "2.1.28+dfsg1-5ubuntu3.2",
+      "package": "libsasl2-2",
+      "reason": "USN-9275-1: libsasl2-2 2.1.28+dfsg1-5ubuntu3.1 -> 2.1.28+dfsg1-5ubuntu3.2"
+    },
+    {
+      "min_version": "2.1.28+dfsg1-5ubuntu3.2",
+      "package": "libsasl2-modules-db",
+      "reason": "USN-9275-1: libsasl2-modules-db 2.1.28+dfsg1-5ubuntu3.1 -> 2.1.28+dfsg1-5ubuntu3.2"
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1294,
+  "chain_id": 1376,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -171,9 +186,9 @@
     "install_prefix": "/opt/zabbix",
     "ref": "7.4.16",
     "repo": "https://github.com/zabbix/zabbix",
-    "source_date_epoch": 1795672829,
+    "source_date_epoch": 1796191718,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 7.4.16-CE-ubuntu24.04-r6 was cut (2026-11-26T06:00:29Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b90dda2ec598, dated 2026-10-20T11:46:44Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 7.4.16-CE-ubuntu24.04-r7 was cut (2026-12-02T06:08:38Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b90dda2ec598, dated 2026-10-20T11:46:44Z (source.commit_epoch).",
     "source_prep": [
       "sed -i 's/{ZABBIX_REVISION}/@COMMIT:10@/g' include/version.h",
       "./bootstrap.sh"

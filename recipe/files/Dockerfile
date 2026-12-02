@@ -1,6 +1,6 @@
 # GENERATED L-009 hermetic C build (--network=none, SBOM+SLSA-attestation-producing).
 # Pinned bases; vendored source (in-tree deps) + extra build debs + runtime debs from Dockerfile.vendor.
-FROM ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289 AS cbuild
+FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2 AS cbuild
 # dpkg-install the vendored EXTRA build debs (pkg-config/libssl-dev/...) — gcc/make are in the builder.
 RUN --mount=type=bind,source=vendored/build-debs,target=/tmp/bdebs \
     set --; for f in /tmp/bdebs/*.deb; do [ -e "$f" ] && set -- "$@" "$f"; done; \
@@ -10,7 +10,7 @@ RUN --mount=type=bind,source=vendored/build-debs,target=/tmp/bdebs \
     { [ -z "$bad" ] || { echo "vendored debs not installed at their vendored version:$bad" >&2; false; }; }
 WORKDIR /src
 COPY vendored/zabbix-src/ .
-ARG SOURCE_DATE_EPOCH=1795672829
+ARG SOURCE_DATE_EPOCH=1796191718
 ENV SOURCE_DATE_EPOCH=${SOURCE_DATE_EPOCH}
 ENV CFLAGS="-O2 -pipe -fPIE -fstack-protector-strong -fstack-clash-protection -D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security" LDFLAGS="-pie -Wl,-z,relro,-z,now,-z,defs -Wl,--as-needed" PERL_HASH_SEED=0 PERL_PERTURB_KEYS=0
 RUN ./configure --prefix=/opt/zabbix --sysconfdir=/etc/zabbix --enable-server --enable-agent --enable-ipv6 --with-postgresql --with-openssl --with-net-snmp --with-ssh --with-ldap --with-libcurl=/usr/bin/curl-config --with-libpcre2 --with-libxml2 --with-openipmi --with-libmodbus --with-ares --with-unixodbc --silent
@@ -19,7 +19,7 @@ RUN make -j"$(nproc)" -s
 RUN make -s install
 RUN rm -f /opt/zabbix/sbin/zabbix_agentd /opt/zabbix/share/man/man8/zabbix_agentd.8 && strip /opt/zabbix/sbin/zabbix_server /opt/zabbix/bin/zabbix_get /opt/zabbix/bin/zabbix_sender
 RUN mkdir -p /opt/zabbix/share/zabbix/database/postgresql && cat database/postgresql/schema.sql database/postgresql/images.sql database/postgresql/data.sql | gzip -9n > /opt/zabbix/share/zabbix/database/postgresql/create.sql.gz && cp COPYING /opt/zabbix/share/zabbix/COPYING
-FROM ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289
+FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2
 ENV DEBIAN_FRONTEND=noninteractive PATH=/opt/zabbix/sbin:/opt/zabbix/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin LANG=C.UTF-8
 RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
     set --; for f in /tmp/debs/*.deb; do [ -e "$f" ] && set -- "$@" "$f"; done; \
@@ -29,7 +29,7 @@ RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
     { [ -z "$bad" ] || { echo "vendored debs not installed at their vendored version:$bad" >&2; false; }; } && \
     rm -rf /var/lib/apt/lists/* \
            /var/log/dpkg.log /var/log/alternatives.log /var/log/apt /var/cache/ldconfig/aux-cache /var/cache/fontconfig
-ARG SOURCE_DATE_EPOCH=1795672829
+ARG SOURCE_DATE_EPOCH=1796191718
 RUN groupadd -r zabbix && useradd -r -g zabbix -d /var/lib/zabbix -m zabbix && \
     mkdir -p /etc/zabbix /etc/zabbix/zabbix_server.d /var/lib/zabbix/export /var/lib/zabbix/snmptraps /var/lib/zabbix/modules /var/lib/zabbix/ssh_keys /var/lib/zabbix/ssl/certs /var/lib/zabbix/ssl/keys /var/lib/zabbix/ssl/ssl_ca && chown -R zabbix:zabbix /etc/zabbix /etc/zabbix/zabbix_server.d /var/lib/zabbix/export /var/lib/zabbix/snmptraps /var/lib/zabbix/modules /var/lib/zabbix/ssh_keys /var/lib/zabbix/ssl/certs /var/lib/zabbix/ssl/keys /var/lib/zabbix/ssl/ssl_ca && \
     : "${SOURCE_DATE_EPOCH:?SOURCE_DATE_EPOCH must be set for a reproducible build}" && \
@@ -45,7 +45,7 @@ LABEL org.opencontainers.image.source="https://github.com/readystack-dev/zabbix"
 LABEL org.opencontainers.image.revision="b90dda2ec5983a92c9671550b5e32947cf241cd2"
 LABEL org.opencontainers.image.licenses="AGPL-3.0-only"
 LABEL org.opencontainers.image.vendor="ReadyStack.dev"
-LABEL org.opencontainers.image.version="7.4.16-CE-ubuntu24.04-r6"
+LABEL org.opencontainers.image.version="7.4.16-CE-ubuntu24.04-r7"
 LABEL readystack.product="zabbix"
 LABEL readystack.edition="CE"
 LABEL readystack.build_method="source-rebuild-c"
