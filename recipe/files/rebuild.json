@@ -16,16 +16,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796191718,
-    "tree_hash": "sha256:25b7a896477eb415645dd9c72d23074a5ffcbf76dfce99439a60b2ac81d36820"
+    "source_date_epoch": 1796335307,
+    "tree_hash": "sha256:c04071da707927c4c32b952a6e2da85acc917c251ab8d114df6a2638d4fe4181"
   },
   "probe": {
     "skip": "this image needs pg (not part of this archive); boot it with your own services as the admin handbook describes"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:8826640b9faec044e70a4e7a7646973985f598b9f454ede22c67ca13899d78ec",
-    "image_manifest_digest": "sha256:b66200cd17526ff5e28492039b9782fd825b88fa136d1dcbfe37671645afe10e",
-    "name": "docker.io/readystack/zabbix:7.4.16-CE-ubuntu24.04-r7"
+    "config_digest": "sha256:dde49782070854d1348e3266196f23c113d3993a3ddd819450d7ee660a8a1fa8",
+    "image_manifest_digest": "sha256:af945d276e1d09341f17f1328c77eaa08176bd953daeff58c2e0caf1aed445c3",
+    "name": "docker.io/readystack/zabbix:7.4.16-CE-ubuntu24.04-r8"
   }
 }

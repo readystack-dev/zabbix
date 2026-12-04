@@ -10,7 +10,7 @@ RUN --mount=type=bind,source=vendored/build-debs,target=/tmp/bdebs \
     { [ -z "$bad" ] || { echo "vendored debs not installed at their vendored version:$bad" >&2; false; }; }
 WORKDIR /src
 COPY vendored/zabbix-src/ .
-ARG SOURCE_DATE_EPOCH=1796191718
+ARG SOURCE_DATE_EPOCH=1796335307
 ENV SOURCE_DATE_EPOCH=${SOURCE_DATE_EPOCH}
 ENV CFLAGS="-O2 -pipe -fPIE -fstack-protector-strong -fstack-clash-protection -D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security" LDFLAGS="-pie -Wl,-z,relro,-z,now,-z,defs -Wl,--as-needed" PERL_HASH_SEED=0 PERL_PERTURB_KEYS=0
 RUN ./configure --prefix=/opt/zabbix --sysconfdir=/etc/zabbix --enable-server --enable-agent --enable-ipv6 --with-postgresql --with-openssl --with-net-snmp --with-ssh --with-ldap --with-libcurl=/usr/bin/curl-config --with-libpcre2 --with-libxml2 --with-openipmi --with-libmodbus --with-ares --with-unixodbc --silent
@@ -29,7 +29,7 @@ RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
     { [ -z "$bad" ] || { echo "vendored debs not installed at their vendored version:$bad" >&2; false; }; } && \
     rm -rf /var/lib/apt/lists/* \
            /var/log/dpkg.log /var/log/alternatives.log /var/log/apt /var/cache/ldconfig/aux-cache /var/cache/fontconfig
-ARG SOURCE_DATE_EPOCH=1796191718
+ARG SOURCE_DATE_EPOCH=1796335307
 RUN groupadd -r zabbix && useradd -r -g zabbix -d /var/lib/zabbix -m zabbix && \
     mkdir -p /etc/zabbix /etc/zabbix/zabbix_server.d /var/lib/zabbix/export /var/lib/zabbix/snmptraps /var/lib/zabbix/modules /var/lib/zabbix/ssh_keys /var/lib/zabbix/ssl/certs /var/lib/zabbix/ssl/keys /var/lib/zabbix/ssl/ssl_ca && chown -R zabbix:zabbix /etc/zabbix /etc/zabbix/zabbix_server.d /var/lib/zabbix/export /var/lib/zabbix/snmptraps /var/lib/zabbix/modules /var/lib/zabbix/ssh_keys /var/lib/zabbix/ssl/certs /var/lib/zabbix/ssl/keys /var/lib/zabbix/ssl/ssl_ca && \
     : "${SOURCE_DATE_EPOCH:?SOURCE_DATE_EPOCH must be set for a reproducible build}" && \
@@ -45,7 +45,7 @@ LABEL org.opencontainers.image.source="https://github.com/readystack-dev/zabbix"
 LABEL org.opencontainers.image.revision="b90dda2ec5983a92c9671550b5e32947cf241cd2"
 LABEL org.opencontainers.image.licenses="AGPL-3.0-only"
 LABEL org.opencontainers.image.vendor="ReadyStack.dev"
-LABEL org.opencontainers.image.version="7.4.16-CE-ubuntu24.04-r7"
+LABEL org.opencontainers.image.version="7.4.16-CE-ubuntu24.04-r8"
 LABEL readystack.product="zabbix"
 LABEL readystack.edition="CE"
 LABEL readystack.build_method="source-rebuild-c"

@@ -94,10 +94,20 @@
       "min_version": "2.1.28+dfsg1-5ubuntu3.2",
       "package": "libsasl2-modules-db",
       "reason": "USN-9275-1: libsasl2-modules-db 2.1.28+dfsg1-5ubuntu3.1 -> 2.1.28+dfsg1-5ubuntu3.2"
+    },
+    {
+      "min_version": "3.0.13-0ubuntu3.18",
+      "package": "libssl3t64",
+      "reason": "USN-9466-1: libssl3t64 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
+    },
+    {
+      "min_version": "3.0.13-0ubuntu3.18",
+      "package": "openssl",
+      "reason": "USN-9466-1: openssl 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1376,
+  "chain_id": 1466,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -186,9 +196,9 @@
     "install_prefix": "/opt/zabbix",
     "ref": "7.4.16",
     "repo": "https://github.com/zabbix/zabbix",
-    "source_date_epoch": 1796191718,
+    "source_date_epoch": 1796335307,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 7.4.16-CE-ubuntu24.04-r7 was cut (2026-12-02T06:08:38Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b90dda2ec598, dated 2026-10-20T11:46:44Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 7.4.16-CE-ubuntu24.04-r8 was cut (2026-12-03T22:01:47Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b90dda2ec598, dated 2026-10-20T11:46:44Z (source.commit_epoch).",
     "source_prep": [
       "sed -i 's/{ZABBIX_REVISION}/@COMMIT:10@/g' include/version.h",
       "./bootstrap.sh"
