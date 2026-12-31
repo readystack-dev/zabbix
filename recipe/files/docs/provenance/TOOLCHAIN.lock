@@ -26,34 +26,34 @@
       "reason": "CVE-2026-89147: libsnmp40t64 5.9.4+dfsg-1.1ubuntu3.2 -> 5.9.4+dfsg-1.1ubuntu3.3"
     },
     {
-      "min_version": "5.38.2-3.2ubuntu0.7",
+      "min_version": "5.38.2-3.2ubuntu0.9",
       "package": "libperl5.38t64",
-      "reason": "USN-9006-1: libperl5.38t64 5.38.2-3.2ubuntu0.6 -> 5.38.2-3.2ubuntu0.7"
+      "reason": "CVE-2026-139841, CVE-2026-139842, CVE-2026-139843, CVE-2026-139845 \u2026: libperl5.38t64 5.38.2-3.2ubuntu0.7 -> 5.38.2-3.2ubuntu0.9"
     },
     {
-      "min_version": "5.38.2-3.2ubuntu0.7",
+      "min_version": "5.38.2-3.2ubuntu0.9",
       "package": "perl",
-      "reason": "USN-9006-1: perl 5.38.2-3.2ubuntu0.6 -> 5.38.2-3.2ubuntu0.7"
+      "reason": "CVE-2026-139841, CVE-2026-139842, CVE-2026-139843, CVE-2026-139845 \u2026: perl 5.38.2-3.2ubuntu0.7 -> 5.38.2-3.2ubuntu0.9"
     },
     {
-      "min_version": "5.38.2-3.2ubuntu0.7",
+      "min_version": "5.38.2-3.2ubuntu0.9",
       "package": "perl-base",
-      "reason": "USN-9006-1: perl-base 5.38.2-3.2ubuntu0.6 -> 5.38.2-3.2ubuntu0.7"
+      "reason": "CVE-2026-139841, CVE-2026-139842, CVE-2026-139843, CVE-2026-139845 \u2026: perl-base 5.38.2-3.2ubuntu0.7 -> 5.38.2-3.2ubuntu0.9"
     },
     {
-      "min_version": "5.38.2-3.2ubuntu0.7",
+      "min_version": "5.38.2-3.2ubuntu0.9",
       "package": "perl-modules-5.38",
-      "reason": "USN-9006-1: perl-modules-5.38 5.38.2-3.2ubuntu0.6 -> 5.38.2-3.2ubuntu0.7"
+      "reason": "CVE-2026-139841, CVE-2026-139842, CVE-2026-139843, CVE-2026-139845 \u2026: perl-modules-5.38 5.38.2-3.2ubuntu0.7 -> 5.38.2-3.2ubuntu0.9"
     },
     {
-      "min_version": "2.39-0ubuntu8.12",
+      "min_version": "2.39-0ubuntu8.14",
       "package": "libc-bin",
-      "reason": "CVE-2026-18374, CVE-2026-84243, CVE-2026-8674, CVE-2026-86805 \u2026: libc-bin 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
+      "reason": "CVE-2026-100290, CVE-2026-115819, CVE-2026-121758, CVE-2026-124024 \u2026: libc-bin 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.14"
     },
     {
-      "min_version": "2.39-0ubuntu8.12",
+      "min_version": "2.39-0ubuntu8.14",
       "package": "libc6",
-      "reason": "CVE-2026-18374, CVE-2026-84243, CVE-2026-8674, CVE-2026-86805 \u2026: libc6 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
+      "reason": "CVE-2026-100290, CVE-2026-115819, CVE-2026-121758, CVE-2026-124024 \u2026: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.14"
     },
     {
       "min_version": "0.10.6-2ubuntu0.6",
@@ -61,29 +61,29 @@
       "reason": "USN-9187-1: libssh-4 0.10.6-2ubuntu0.5 -> 0.10.6-2ubuntu0.6"
     },
     {
-      "min_version": "1.20.1-6ubuntu2.12",
+      "min_version": "1.20.1-6ubuntu2.13",
       "package": "libgssapi-krb5-2",
-      "reason": "USN-9202-1: libgssapi-krb5-2 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+      "reason": "CVE-2026-131918, CVE-2026-137717, CVE-2026-138338, CVE-2026-144713 \u2026: libgssapi-krb5-2 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
     },
     {
-      "min_version": "1.20.1-6ubuntu2.12",
+      "min_version": "1.20.1-6ubuntu2.13",
       "package": "libk5crypto3",
-      "reason": "USN-9202-1: libk5crypto3 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+      "reason": "CVE-2026-131918, CVE-2026-137717, CVE-2026-138338, CVE-2026-144713 \u2026: libk5crypto3 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
     },
     {
-      "min_version": "1.20.1-6ubuntu2.12",
+      "min_version": "1.20.1-6ubuntu2.13",
       "package": "libkrb5-3",
-      "reason": "USN-9202-1: libkrb5-3 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+      "reason": "CVE-2026-131918, CVE-2026-137717, CVE-2026-138338, CVE-2026-144713 \u2026: libkrb5-3 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
     },
     {
-      "min_version": "1.20.1-6ubuntu2.12",
+      "min_version": "1.20.1-6ubuntu2.13",
       "package": "libkrb5support0",
-      "reason": "USN-9202-1: libkrb5support0 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+      "reason": "CVE-2026-131918, CVE-2026-137717, CVE-2026-138338, CVE-2026-144713 \u2026: libkrb5support0 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
     },
     {
-      "min_version": "74.2-1ubuntu3.2",
+      "min_version": "74.2-1ubuntu3.3",
       "package": "libicu74",
-      "reason": "UBUNTU-CVE-2025-5222: libicu74 74.2-1ubuntu3.1 -> 74.2-1ubuntu3.2"
+      "reason": "UBUNTU-CVE-2025-5222, USN-9584-1: libicu74 74.2-1ubuntu3.2 -> 74.2-1ubuntu3.3"
     },
     {
       "min_version": "2.1.28+dfsg1-5ubuntu3.2",
@@ -104,20 +104,75 @@
       "min_version": "3.0.13-0ubuntu3.18",
       "package": "openssl",
       "reason": "USN-9466-1: openssl 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
+    },
+    {
+      "min_version": "16.16-0ubuntu0.24.04.1",
+      "package": "libpq5",
+      "reason": "CVE-2026-116307, CVE-2026-116309, CVE-2026-116315, CVE-2026-116325 \u2026: libpq5 16.15-0ubuntu0.24.04.1 -> 16.16-0ubuntu0.24.04.1"
+    },
+    {
+      "min_version": "1:4.13+dfsg1-4ubuntu3.4",
+      "package": "login",
+      "reason": "CVE-2026-150246: login 1:4.13+dfsg1-4ubuntu3.2 -> 1:4.13+dfsg1-4ubuntu3.4"
+    },
+    {
+      "min_version": "1:4.13+dfsg1-4ubuntu3.4",
+      "package": "passwd",
+      "reason": "CVE-2026-150246: passwd 1:4.13+dfsg1-4ubuntu3.2 -> 1:4.13+dfsg1-4ubuntu3.4"
+    },
+    {
+      "min_version": "16.16-0ubuntu0.24.04.1",
+      "package": "postgresql-client-16",
+      "reason": "CVE-2026-116303, CVE-2026-116304, CVE-2026-116306, CVE-2026-116307 \u2026: postgresql-client-16 16.15-0ubuntu0.24.04.1 -> 16.16-0ubuntu0.24.04.1"
+    },
+    {
+      "min_version": "8.5.0-2ubuntu10.18",
+      "package": "libcurl4t64",
+      "reason": "CVE-2026-111951, CVE-2026-125700, UBUNTU-CVE-2026-8286, UBUNTU-CVE-2026-8926: libcurl4t64 8.5.0-2ubuntu10.16 -> 8.5.0-2ubuntu10.18"
+    },
+    {
+      "min_version": "14.2.0-4ubuntu2~24.04.2",
+      "package": "gcc-14-base",
+      "reason": "CVE-2026-102010: gcc-14-base 14.2.0-4ubuntu2~24.04.1 -> 14.2.0-4ubuntu2~24.04.2"
+    },
+    {
+      "min_version": "14.2.0-4ubuntu2~24.04.2",
+      "package": "libgcc-s1",
+      "reason": "CVE-2026-102010: libgcc-s1 14.2.0-4ubuntu2~24.04.1 -> 14.2.0-4ubuntu2~24.04.2"
+    },
+    {
+      "min_version": "14.2.0-4ubuntu2~24.04.2",
+      "package": "libstdc++6",
+      "reason": "CVE-2026-102010: libstdc++6 14.2.0-4ubuntu2~24.04.1 -> 14.2.0-4ubuntu2~24.04.2"
+    },
+    {
+      "min_version": "1.35+dfsg-3ubuntu0.5",
+      "package": "tar",
+      "reason": "CVE-2026-18477, CVE-2026-18508: tar 1.35+dfsg-3ubuntu0.4 -> 1.35+dfsg-3ubuntu0.5"
+    },
+    {
+      "min_version": "1.22.6ubuntu6.7",
+      "package": "dpkg",
+      "reason": "CVE-2026-91094: dpkg 1.22.6ubuntu6.6 -> 1.22.6ubuntu6.7"
+    },
+    {
+      "min_version": "1.5.5+dfsg2-2ubuntu0.1",
+      "package": "libzstd1",
+      "reason": "CVE-2026-124851: libzstd1 1.5.5+dfsg2-2build1.1 -> 1.5.5+dfsg2-2ubuntu0.1"
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1466,
+  "chain_id": 1794,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
+      "digest": "sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb",
       "ref": "ubuntu:24.04",
       "role": "builder"
     },
     {
-      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
+      "digest": "sha256:71ce974fca8456629225ce15108a7d8907a5a24da3afc1d45936d043dbf0d8eb",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -196,9 +251,9 @@
     "install_prefix": "/opt/zabbix",
     "ref": "7.4.16",
     "repo": "https://github.com/zabbix/zabbix",
-    "source_date_epoch": 1796335307,
+    "source_date_epoch": 1796794005,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 7.4.16-CE-ubuntu24.04-r8 was cut (2026-12-03T22:01:47Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b90dda2ec598, dated 2026-10-20T11:46:44Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 7.4.16-CE-ubuntu24.04-r9 was cut (2026-12-09T05:26:45Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit b90dda2ec598, dated 2026-10-20T11:46:44Z (source.commit_epoch).",
     "source_prep": [
       "sed -i 's/{ZABBIX_REVISION}/@COMMIT:10@/g' include/version.h",
       "./bootstrap.sh"

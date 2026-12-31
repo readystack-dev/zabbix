@@ -2,17 +2,15 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fzabbix-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/zabbix) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/zabbix)](https://hub.docker.com/r/readystack/zabbix) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/zabbix) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fzabbix-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/zabbix) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/zabbix)](https://hub.docker.com/r/readystack/zabbix)
 
 # Zabbix: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/zabbix:7.4.16-CE-ubuntu24.04-r8`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/zabbix:7.4.16-CE-ubuntu24.04-r9`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [7.4.16-CE-ubuntu24.04-r8](https://github.com/readystack-dev/zabbix/releases/tag/7.4.16-CE-ubuntu24.04-r8)
-- Image: [`docker.io/readystack/zabbix:7.4.16-CE-ubuntu24.04-r8`](https://hub.docker.com/r/readystack/zabbix/tags), manifest digest `sha256:af945d276e1d09341f17f1328c77eaa08176bd953daeff58c2e0caf1aed445c3`
+- Release: [7.4.16-CE-ubuntu24.04-r9](https://github.com/readystack-dev/zabbix/releases/tag/7.4.16-CE-ubuntu24.04-r9)
+- Image: [`docker.io/readystack/zabbix:7.4.16-CE-ubuntu24.04-r9`](https://hub.docker.com/r/readystack/zabbix/tags), manifest digest `sha256:fbb660738bfa535037abd1a2e87523125fb38e9237d3ee2b510d026d75c8f821`
 - Product page: https://readystack.dev/products/zabbix
-- Source and build recipe: https://readystack.dev/products/zabbix/recipe
-- Build trail: https://readystack.dev/products/zabbix/trail/7.4.16-CE-ubuntu24.04-r8
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=zabbix
 
 ## The image
@@ -29,23 +27,11 @@ A typical use: An IT team looks after switches, servers and databases across sev
 
 From the upstream project's own description: https://github.com/zabbix/zabbix, https://www.zabbix.com/documentation/current/en/manual/introduction/about.
 
-## This release
-
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-04 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
-  - Docker Scout counts 126 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
-- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
-- Runs as a non-root user (`zabbix`).
-- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-04; the rebuilt image digest is the published one.
-- Base: Ubuntu 24.04.
-
-The current grade, measured again every day, is on https://readystack.dev/products/zabbix.
-
 Zabbix is distributed under its upstream licence (AGPL-3.0-only); the kit contains upstream's source under that licence, and each vendored component under its own.
 
 ## Download
 
-From the [7.4.16-CE-ubuntu24.04-r8 release](https://github.com/readystack-dev/zabbix/releases/tag/7.4.16-CE-ubuntu24.04-r8): `ReadyStack-zabbix-7.4.16-CE-ubuntu24.04-r8.tar.gz` (368.1 MB), SHA-256 `fe5b9782da4bde876e336df02fb6b1754ab52f7444f8b59704d3d4afbd933a1d`.
+From the [7.4.16-CE-ubuntu24.04-r9 release](https://github.com/readystack-dev/zabbix/releases/tag/7.4.16-CE-ubuntu24.04-r9): `ReadyStack-zabbix-7.4.16-CE-ubuntu24.04-r9.tar.gz` (376.0 MB), SHA-256 `a517aee3931a4233301a017e544003a041608ab3e2f3e6f2d48e63eae9b2f48f`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +43,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-zabbix-7.4.16-CE-ubuntu24.04-r8.rebuild.json.sigstore ReadyStack-zabbix-7.4.16-CE-ubuntu24.04-r8.rebuild.json
+  --bundle ReadyStack-zabbix-7.4.16-CE-ubuntu24.04-r9.rebuild.json.sigstore ReadyStack-zabbix-7.4.16-CE-ubuntu24.04-r9.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-zabbix-7.4.16-CE-ubuntu24.04-r8.tar.gz
-cd 7.4.16-CE-ubuntu24.04-r8
+tar -xpzf ReadyStack-zabbix-7.4.16-CE-ubuntu24.04-r9.tar.gz
+cd 7.4.16-CE-ubuntu24.04-r9
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-zabbix-7.4.16-CE-ubuntu24.04-r8.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-zabbix-7.4.16-CE-ubuntu24.04-r9.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 

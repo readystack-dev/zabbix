@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:af945d276e1d09341f17f1328c77eaa08176bd953daeff58c2e0caf1aed445c3
-config_digest=sha256:dde49782070854d1348e3266196f23c113d3993a3ddd819450d7ee660a8a1fa8
-tag=readystack/zabbix:7.4.16-CE-ubuntu24.04-r8
+image_manifest_digest=sha256:377ec835a61c630c624e74e0c4f7be4010e1393a855799c38099b710f7f80554
+config_digest=sha256:bb8ea93e86c83ad9ec47c3930dcfe508ffa0c706373f65032b5067afb98b0430
+tag=readystack/zabbix:7.4.16-CE-ubuntu24.04-r9
 probe_port=10051
 probe_path=/
 probe_timeout=180
